@@ -35,6 +35,7 @@ Visualizations
 - Genre Analysis
 - Movie Duration Histogram
 - Month-wise Content Addition
+- Ywar wise TVshows vs Movies added
 
 Project Outcome
 
